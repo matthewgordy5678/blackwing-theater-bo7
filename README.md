@@ -8,7 +8,7 @@ A custom Zombies map for Black Ops 7, made for Kronos. The lake house of Ashes o
 
 ## Download
 
-Get **Blackwing-Theater-0.9.zip** from [Releases](https://github.com/matthewgordy5678/blackwing-theater-bo7/releases) and follow the [install steps](#install).
+Get **Blackwing-Theater-0.9.1.zip** from [Releases](https://github.com/matthewgordy5678/blackwing-theater-bo7/releases) and follow the [install steps](#install).
 
 **This is a test version.** See [Known issues](#known-issues) first.
 
@@ -51,6 +51,12 @@ To remove it, delete the folder `bw_theater`.
 - There is no own map card or loading picture.
 
 Found something? Please open an [issue](https://github.com/matthewgordy5678/blackwing-theater-bo7/issues).
+
+## More from Blackwing
+
+- [Blackwing Factory](https://github.com/matthewgordy5678/blackwing-factory-bo7)
+- [Blackwing Dig Site](https://github.com/matthewgordy5678/blackwing-dig-site-bo7)
+- [Blackwing Signal Breach](https://github.com/matthewgordy5678/blackwing-signal-breach-bo7)
 
 ---
 

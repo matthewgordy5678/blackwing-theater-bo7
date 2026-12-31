@@ -397,7 +397,7 @@ bw_kib_perkskin(e)
         for (level.bw_kib_k3 = level.bw_kia_z; level.bw_kib_k3 < level.a_s_perk_machines.size && !isdefined(level.bw_kib_s1); level.bw_kib_k3++)
         {
             level.bw_kib_s3 = level.a_s_perk_machines[level.bw_kib_k3];
-            if (isdefined(level.bw_kib_s3) && isdefined(level.bw_kib_s3.script_noteworthy) && level.bw_kib_s3.script_noteworthy == e.bw_kib_pk && isdefined(level.bw_kib_s3.mdl_perk_machine))
+            if (isdefined(level.bw_kib_s3) && isdefined(level.bw_kib_s3.var_94650194e2160349) && level.bw_kib_s3.var_94650194e2160349 == e.bw_kib_pk && isdefined(level.bw_kib_s3.mdl_perk_machine))
             {
                 if (isent(level.bw_kib_s3.mdl_perk_machine))
                 {
